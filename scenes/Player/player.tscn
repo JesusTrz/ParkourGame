@@ -188,6 +188,9 @@ size = Vector2(68, 198)
 script = ExtResource("1_uiqp4")
 speed = 450.0
 jump_speed = 600.0
+gravity = 980.0
+coyote_time = 0.3
+jump_buffer_time = 0.3
 
 [node name="AnimatedPlayer" type="AnimatedSprite2D" parent="." unique_id=1276093862]
 sprite_frames = SubResource("SpriteFrames_efgyc")

@@ -1,13 +1,17 @@
 extends CharacterBody2D
 
-#Variables
-var is_facing_right = true
-var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
-
 #Variables Seteables
 @export var speed: float
 @export var jump_speed: float
-# @export var gravity: float
+@export var gravity: float
+@export var coyote_time: float
+@export var jump_buffer_time: float
+
+#Variables
+var is_facing_right = true
+#var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
+var coyote_timer = 0.0
+var jump_buffer_timer = 0.0
 
 #Nodo de animación
 @onready var animated_player: AnimatedSprite2D = $AnimatedPlayer
@@ -25,8 +29,18 @@ func movement():
 	move_and_slide()
 
 func jump(delta):
-	if Input.is_action_just_pressed("up") && is_on_floor():
+	if Input.is_action_just_pressed("up"):
+		jump_buffer_timer = jump_buffer_time
+	
+	if is_on_floor():
+		coyote_timer = coyote_time
+	else:
+		coyote_timer -= delta
+	
+	if jump_buffer_timer > 0 && (is_on_floor() || coyote_timer > 0):
 		velocity.y = -jump_speed
+		coyote_timer = 0.0
+		jump_buffer_timer = 0.0
 	if !is_on_floor():
 		velocity.y += gravity * delta
 
