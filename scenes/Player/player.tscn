@@ -182,20 +182,33 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nasmj"]
-size = Vector2(68, 198)
+size = Vector2(60, 195)
 
 [node name="Player" type="CharacterBody2D" unique_id=115940533]
+scale = Vector2(0.5, 0.5)
 script = ExtResource("1_uiqp4")
 speed = 450.0
 jump_speed = 600.0
 gravity = 980.0
-coyote_time = 0.3
-jump_buffer_time = 0.3
+coyote_time = 0.1
+jump_buffer_time = 0.1
+corner_correction_amount = 1.5
+metadata/_edit_group_ = true
 
 [node name="AnimatedPlayer" type="AnimatedSprite2D" parent="." unique_id=1276093862]
 sprite_frames = SubResource("SpriteFrames_efgyc")
-animation = &"fall"
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=5825077]
-position = Vector2(-12, 20)
+position = Vector2(-13, 21.5)
 shape = SubResource("RectangleShape2D_nasmj")
+
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=812583077]
+position = Vector2(-46, -3)
+scale = Vector2(5, 5)
+target_position = Vector2(0, -22)
+
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=1382470815]
+position = Vector2(20, -3)
+scale = Vector2(5, 5)
+target_position = Vector2(0, -22)

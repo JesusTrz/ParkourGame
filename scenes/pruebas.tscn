@@ -21,6 +21,32 @@ texture = ExtResource("1_fovml")
 position = Vector2(254.5, 20)
 shape = SubResource("RectangleShape2D_5xvn7")
 
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=300514746]
+position = Vector2(-384, 510)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D3" unique_id=1240549769]
+position = Vector2(255.5, 22)
+scale = Vector2(4.9921875, 0.65625)
+texture = ExtResource("1_fovml")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1705624840]
+position = Vector2(254.5, 20)
+shape = SubResource("RectangleShape2D_5xvn7")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=1828775077]
+position = Vector2(277, 293)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D4" unique_id=1132271802]
+position = Vector2(255.5, 22)
+scale = Vector2(4.9921875, 0.65625)
+texture = ExtResource("1_fovml")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1857035793]
+position = Vector2(254.5, 20)
+shape = SubResource("RectangleShape2D_5xvn7")
+
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=321284937]
 position = Vector2(1241, 725)
 metadata/_edit_group_ = true
@@ -35,4 +61,4 @@ position = Vector2(254.5, 20)
 shape = SubResource("RectangleShape2D_5xvn7")
 
 [node name="Player" parent="." unique_id=115940533 instance=ExtResource("2_51xh1")]
-position = Vector2(495, 373)
+position = Vector2(530, 536)
