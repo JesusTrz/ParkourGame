@@ -43,6 +43,10 @@ func jump(delta):
 		velocity.y = -jump_speed
 		coyote_timer = 0.0
 		jump_buffer_timer = 0.0
+	
+	if jump_buffer_timer > 0:
+		jump_buffer_timer -= delta
+	
 	if !is_on_floor():
 		velocity.y += gravity * delta
 		correct_corner()
