@@ -19,7 +19,7 @@ Proyecto del tutorial de YisusDev: [ver el video en YouTube](https://youtu.be/zY
 
 ## Licencia y créditos
 
-- **Código y escenas:** licencia MIT. Puedes usarlos y modificarlos conservando el aviso de autoría.
+- **Código y escenas:** licencia MIT (ver [`LICENSE`](LICENSE)). Puedes usarlos y modificarlos conservando el aviso de autoría.
 - **Tiles** (`assets/Tiles`): [1-Bit Tiles Reloaded](https://pickle-seller.itch.io/clean-1-bit-tiles-32x32) de pickle_seller, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No están cubiertos por la licencia MIT.
 - **Sprites del personaje** (`assets/player`): [Human Male Model](https://smoulderblock.itch.io/human-male-model) de SmoulderBlock. Su autor permite usarlos y modificarlos gratis. No están cubiertos por la licencia MIT: descárgalos desde su página si quieres usarlos en tu proyecto.
 - **Icono de Godot** (`icon.svg`): logo de Godot Engine, de Andrea Calabró, CC BY 4.0.
